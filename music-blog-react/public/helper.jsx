@@ -1,0 +1,1 @@
+const clientID = import.meta.env.VITE_SPOTIFY_CLIENT_ID;

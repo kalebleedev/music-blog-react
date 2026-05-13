@@ -1,13 +1,31 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
+
 import './App.css'
 
 function App() {
   return(
     <>
-      <h1>Hello World</h1>
+      <div className="page-structure">
+          <div className="header-container">
+              <div className="header-left">
+
+              </div>
+              <div className="header-middle">
+
+              </div>
+              <div className="header-right">
+
+              </div>
+          </div>
+
+          <div className = "tab-container">
+
+          </div>
+
+          <div className="main-content-container">
+
+          </div>
+      </div>
     </>
   )
 }
